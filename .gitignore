@@ -1,0 +1,7 @@
+﻿.env
+venv311/
+__pycache__/
+*.pyc
+.vscode/
+.chroma/
+vector_store/
